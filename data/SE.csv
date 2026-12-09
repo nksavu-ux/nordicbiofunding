@@ -1,0 +1,221 @@
+country_code,funder,org_number,company_name,size_class,bio_category,funding_year,awarded_eur,size_basis
+SE,Vinnova,559066-1608,Addi Medical AB,micro,Digitaalinen terveys ja terveystekoäly,2021,500969.62,headcount_award_year
+SE,Vinnova,559090-5161,Advanced ECG Systems AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,25296.11,Vinnova_7_award_year
+SE,Vinnova,559095-7477,Alertix Veterinary Diagnostics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2021,57821.13,Vinnova_7_award_year
+SE,Vinnova,559150-8642,Alex Therapeutics AB,micro,Digitaalinen terveys ja terveystekoäly,2021,83772.73,headcount_award_year
+SE,Vinnova,559173-7985,AlgoDx AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,81315.02,Vinnova_7_award_year
+SE,Vinnova,559216-2332,AmyloiDia Sweden AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2021,24639.04,Vinnova_7_award_year
+SE,Vinnova,559123-6624,ArgusEye AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2021,20115.32,Vinnova_7_award_year
+SE,Vinnova,559184-0136,Asgard Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2021,94766.86,headcount_award_year + Vinnova_7
+SE,Vinnova,559247-7243,Bestla Health AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,29566.85,Vinnova_7_award_year
+SE,Vinnova,559229-7336,BioCell Analytica Uppsala AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2021,4899.13,Vinnova_7_award_year
+SE,Vinnova,556650-7264,Bioservo Technologies AB,small,Lääkinnälliset laitteet,2021,98556.15,headcount_nearby_year
+SE,Vinnova,559291-9681,Countagen AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2021,29566.85,Vinnova_7_award_year
+SE,Vinnova,559248-6889,Cyclezyme AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2021,24639.04,Vinnova_7_award_year
+SE,Vinnova,559159-3867,DermaCut AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,29467.13,Vinnova_7_award_year
+SE,Vinnova,559210-4359,Emollivet AB,micro_or_small,Maatalousbioteknologia,2021,29566.85,Vinnova_7_award_year
+SE,Vinnova,559191-1457,FenoMark Diagnostics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2021,39422.46,Vinnova_7_award_year
+SE,Vinnova,559025-3828,Geras Solutions AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,40594.01,Vinnova_7_award_year
+SE,Vinnova,556860-8284,Icellate Medical AB,small,Diagnostiikka ja bioanalytiikka,2021,219013.75,headcount_nearby_year
+SE,Vinnova,559120-9753,Iscaff Pharma AB,micro_or_small,Lääkinnälliset laitteet,2021,24639.04,Vinnova_7_award_year
+SE,Vinnova,559239-8746,Key2Brain AB,micro_or_small,Lääkekehitys ja lääkkeet,2021,4918.93,Vinnova_7_award_year
+SE,Vinnova,559124-3695,MYCORENA AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2021,55837.74,Vinnova_7_award_year
+SE,Vinnova,559303-1221,Mantis Photonics AB,micro_or_small,Lääkinnälliset laitteet,2021,5341.71,Vinnova_7_award_year
+SE,Vinnova,559167-1069,MedCer AB,micro_or_small,Lääkinnälliset laitteet,2021,12910.86,Vinnova_7_award_year
+SE,Vinnova,559082-7050,Medow AB,micro_or_small,Lääkinnälliset laitteet,2021,6136.3,Vinnova_7_award_year
+SE,Vinnova,559296-0644,Meela AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,29566.85,Vinnova_7_award_year
+SE,Vinnova,559195-5918,Moligo Technologies AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2021,45582.22,Vinnova_7_award_year
+SE,Vinnova,559258-9716,Nanolyze AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2021,24639.04,Vinnova_7_award_year
+SE,Vinnova,559274-1267,Nyctea Technologies AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2021,29508.6,Vinnova_7_award_year
+SE,Vinnova,559200-9715,OneTwo Analytics AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,4927.81,Vinnova_7_award_year
+SE,Vinnova,559282-6076,PERIsign AB,micro_or_small,Lääkinnälliset laitteet,2021,24639.04,Vinnova_7_award_year
+SE,Vinnova,556923-0955,Pharem Biotech AB,micro,Teollinen ja ympäristöbioteknologia,2021,9855.62,headcount_nearby_year
+SE,Vinnova,559180-2342,Probingon AB,micro_or_small,Lääkinnälliset laitteet,2021,4927.81,Vinnova_7_award_year
+SE,Vinnova,556810-9465,QureTech Bio AB,micro,Lääkekehitys ja lääkkeet,2021,68669.1,headcount_nearby_year
+SE,Vinnova,559239-2814,RegenCura AB,micro_or_small,Biomateriaalit,2021,44350.27,Vinnova_7_award_year
+SE,Vinnova,559234-1910,Sleip AI AB,micro_or_small,Maatalousbioteknologia,2021,39422.46,Vinnova_7_award_year
+SE,Vinnova,559202-6271,Sobrera Pharma AB,micro_or_small,Lääkekehitys ja lääkkeet,2021,24639.04,Vinnova_7_award_year
+SE,Vinnova,559214-6004,Stratipath AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2021,178650.85,Vinnova_7_award_year
+SE,Vinnova,559237-6437,Vakona AB,micro_or_small,Lääkekehitys ja lääkkeet,2021,4927.81,Vinnova_7_award_year
+SE,Vinnova,559247-1790,VirtualRehab ART4Health AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,4927.81,Vinnova_7_award_year
+SE,Vinnova,559229-4770,VoiceDiagnostic Sweden AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,68533.96,Vinnova_7_award_year
+SE,Vinnova,559207-7191,Volta Greentech AB,micro_or_small,Maatalousbioteknologia,2021,159574.2,Vinnova_7_award_year
+SE,Vinnova,559213-5809,WordDiagnostics AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2021,143789.32,Vinnova_7_award_year
+SE,Vinnova,559231-5518,ZYMIQ Biopharma AB,micro_or_small,Lääkekehitys ja lääkkeet,2021,4927.81,Vinnova_7_award_year
+SE,Vinnova,559066-1608,Addi Medical AB,micro,Digitaalinen terveys ja terveystekoäly,2022,-13678.34,headcount_award_year
+SE,Vinnova,559193-4764,Akira Science AB,micro_or_small,Lääkinnälliset laitteet,2022,25400.77,Vinnova_7_award_year
+SE,Vinnova,559095-7477,Alertix Veterinary Diagnostics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2022,39982.69,Vinnova_7_award_year
+SE,Vinnova,559150-8642,Alex Therapeutics AB,small,Digitaalinen terveys ja terveystekoäly,2022,50801.54,headcount_award_year
+SE,Vinnova,559216-2332,AmyloiDia Sweden AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2022,4703.85,Vinnova_7_award_year
+SE,Vinnova,559324-6472,AquaFood AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2022,25400.77,Vinnova_7_award_year
+SE,Vinnova,559184-0136,Asgard Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2022,84128.91,headcount_award_year
+SE,Vinnova,559327-3211,Basic Genomics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2022,25400.77,Vinnova_7_award_year
+SE,Vinnova,559247-7243,Bestla Health AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2022,76202.3,Vinnova_7_award_year
+SE,Vinnova,556754-5735,Biomedical Bonding AB,micro,Biomateriaalit,2022,145425.84,headcount_nearby_year
+SE,Vinnova,556650-7264,Bioservo Technologies AB,small,Lääkinnälliset laitteet,2022,216376.91,headcount_award_year
+SE,Vinnova,559248-6889,Cyclezyme AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2022,50425.23,Vinnova_7_award_year
+SE,Vinnova,559159-3867,DermaCut AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2022,75937.1,Vinnova_7_award_year
+SE,Vinnova,556966-4955,Elicera Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2022,15996.25,headcount_nearby_year
+SE,Vinnova,559191-1457,FenoMark Diagnostics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2022,30574.99,Vinnova_7_award_year
+SE,Vinnova,559025-3828,Geras Solutions AB,micro,Digitaalinen terveys ja terveystekoäly,2022,60767.34,headcount_nearby_year
+SE,Vinnova,556860-8284,Icellate Medical AB,small,Diagnostiikka ja bioanalytiikka,2022,222648.64,headcount_award_year
+SE,Vinnova,559238-3938,ImmuneDiscover Sweden AB,micro_or_small,Lääkekehitys ja lääkkeet,2022,4703.85,Vinnova_7_award_year
+SE,Vinnova,559202-6297,Implexion Pharma AB,micro_or_small,Lääkekehitys ja lääkkeet,2022,25400.77,Vinnova_7_award_year
+SE,Vinnova,559120-9753,Iscaff Pharma AB,micro_or_small,Lääkinnälliset laitteet,2022,4703.85,Vinnova_7_award_year
+SE,Vinnova,559384-5778,Leyr Health AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2022,31045.39,Vinnova_7_award_year
+SE,Vinnova,559381-0053,Lucky Loop Medical AB,micro_or_small,Lääkinnälliset laitteet,2022,25400.77,Vinnova_7_award_year
+SE,Vinnova,559124-3695,MYCORENA AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2022,30733.32,Vinnova_7_award_year
+SE,Vinnova,559303-1221,Mantis Photonics AB,micro_or_small,Lääkinnälliset laitteet,2022,1274.73,Vinnova_7_award_year
+SE,Vinnova,559195-5918,Moligo Technologies AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2022,47038.46,Vinnova_7_award_year
+SE,Vinnova,559336-4465,MycoMine AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2022,25400.77,Vinnova_7_award_year
+SE,Vinnova,559053-3658,NEOGAP Therapeutics AB,small,Lääkekehitys ja lääkkeet,2022,5169.23,headcount_nearby_year
+SE,Vinnova,559258-9716,Nanolyze AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2022,4703.85,Vinnova_7_award_year
+SE,Vinnova,559320-6773,Navari Surgical AB,micro_or_small,Lääkinnälliset laitteet,2022,34272.22,Vinnova_7_award_year
+SE,Vinnova,559282-6076,PERIsign AB,micro_or_small,Lääkinnälliset laitteet,2022,50425.23,Vinnova_7_award_year
+SE,Vinnova,559355-9981,Prolevi Bio AB,micro_or_small,Lääkekehitys ja lääkkeet,2022,25400.77,Vinnova_7_award_year
+SE,Vinnova,556810-9465,QureTech Bio AB,micro,Lääkekehitys ja lääkkeet,2022,207470.02,headcount_nearby_year
+SE,Vinnova,559319-9960,Rarity Bioscience AB,micro,Diagnostiikka ja bioanalytiikka,2022,74703.71,headcount_award_year
+SE,Vinnova,559234-1910,Sleip AI AB,micro_or_small,Maatalousbioteknologia,2022,47038.46,Vinnova_7_award_year
+SE,Vinnova,559202-6271,Sobrera Pharma AB,micro_or_small,Lääkekehitys ja lääkkeet,2022,4703.85,Vinnova_7_award_year
+SE,Vinnova,559274-2406,Sorbus Biomedical AB,micro_or_small,Lääkinnälliset laitteet,2022,25400.77,Vinnova_7_award_year
+SE,Vinnova,559346-0586,Stealth Labels Biotech AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2022,41205.69,Vinnova_7_award_year
+SE,Vinnova,559335-7972,UTIlizer AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2022,38957.25,Vinnova_7_award_year
+SE,Vinnova,559120-3830,VOC Diagnostics AB,micro,Diagnostiikka ja bioanalytiikka,2022,28223.07,headcount_nearby_year
+SE,Vinnova,559229-4770,VoiceDiagnostic Sweden AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2022,50291.05,Vinnova_7_award_year
+SE,Vinnova,559207-7191,Volta Greentech AB,micro_or_small,Maatalousbioteknologia,2022,52494.61,Vinnova_7_award_year
+SE,Vinnova,559387-9066,AirZyme Sweden AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2023,101927.03,Vinnova_7_award_year
+SE,Vinnova,559193-4764,Akira Science AB,micro_or_small,Lääkinnälliset laitteet,2023,18294.59,Vinnova_7_award_year
+SE,Vinnova,559355-2762,Alder Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2023,75465.21,headcount_award_year
+SE,Vinnova,559150-8642,Alex Therapeutics AB,small,Digitaalinen terveys ja terveystekoäly,2023,34846.85,headcount_award_year
+SE,Vinnova,559216-2332,AmyloiDia Sweden AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2023,70564.87,Vinnova_7_award_year
+SE,Vinnova,559248-2870,Aplex Bio AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2023,18520.49,Vinnova_7_award_year
+SE,Vinnova,559324-6472,AquaFood AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2023,2613.51,Vinnova_7_award_year
+SE,Vinnova,559184-0136,Asgard Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2023,89388.07,headcount_award_year
+SE,Vinnova,559327-3211,Basic Genomics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2023,66818.83,Vinnova_7_award_year
+SE,Vinnova,559291-0797,Beat Vascular Health AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2023,95946.26,Vinnova_7_award_year
+SE,Vinnova,559247-7243,Bestla Health AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2023,7840.54,Vinnova_7_award_year
+SE,Vinnova,559026-9360,BioReperia AB,micro,Lääkekehitys ja lääkkeet,2023,124867.88,headcount_nearby_year
+SE,Vinnova,556754-5735,Biomedical Bonding AB,micro,Biomateriaalit,2023,294197.81,headcount_nearby_year
+SE,Vinnova,556650-7264,Bioservo Technologies AB,small,Lääkinnälliset laitteet,2023,136743.82,headcount_nearby_year
+SE,Vinnova,559430-2068,Blood Simpling AB,micro_or_small,Lääkinnälliset laitteet,2023,23521.62,Vinnova_7_award_year
+SE,Vinnova,559523-4435,Bonsai Biotherapeutics AB,micro,Lääkekehitys ja lääkkeet,2023,13728.49,headcount_nearby_year
+SE,Vinnova,556964-8438,Cellevate AB,small,Teollinen ja ympäristöbioteknologia,2023,37173.85,headcount_nearby_year
+SE,Vinnova,559401-2345,Curve Biotech AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2023,23521.62,Vinnova_7_award_year
+SE,Vinnova,559248-6889,Cyclezyme AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2023,43210.09,Vinnova_7_award_year
+SE,Vinnova,559159-3867,DermaCut AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2023,44986.62,Vinnova_7_award_year
+SE,Vinnova,556966-4955,Elicera Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2023,47048.89,headcount_nearby_year
+SE,Vinnova,559273-0781,Epigenica AB,micro,Diagnostiikka ja bioanalytiikka,2023,24723.58,headcount_nearby_year
+SE,Vinnova,559000-7026,Gedea Biotech AB,micro,Lääkekehitys ja lääkkeet,2023,208770.97,headcount_nearby_year
+SE,Vinnova,559025-3828,Geras Solutions AB,micro,Digitaalinen terveys ja terveystekoäly,2023,37245.48,headcount_nearby_year
+SE,Vinnova,556860-8284,Icellate Medical AB,small,Diagnostiikka ja bioanalytiikka,2023,353037.78,headcount_nearby_year
+SE,Vinnova,559202-6297,Implexion Pharma AB,micro_or_small,Lääkekehitys ja lääkkeet,2023,1480.99,Vinnova_7_award_year
+SE,Vinnova,559239-8746,Key2Brain AB,micro_or_small,Lääkekehitys ja lääkkeet,2023,148970.28,Vinnova_7_award_year
+SE,Vinnova,559384-5778,Leyr Health AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2023,31971.98,Vinnova_7_award_year
+SE,Vinnova,559381-0053,Lucky Loop Medical AB,micro_or_small,Lääkinnälliset laitteet,2023,2613.51,Vinnova_7_award_year
+SE,Vinnova,559303-1221,Mantis Photonics AB,micro_or_small,Lääkinnälliset laitteet,2023,4721.71,Vinnova_7_award_year
+SE,Vinnova,559296-0644,Meela AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2023,70564.87,Vinnova_7_award_year
+SE,Vinnova,559163-6393,MetaCurUm Biotech AB,micro,Lääkekehitys ja lääkkeet,2023,76088.95,headcount_nearby_year
+SE,Vinnova,559343-3369,Mim Neurosciences AB,micro_or_small,Lääkekehitys ja lääkkeet,2023,23286.41,Vinnova_7_award_year
+SE,Vinnova,559336-4465,MycoMine AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2023,104540.54,Vinnova_7_award_year
+SE,Vinnova,556965-8361,NextCell Pharma AB,small,Lääkekehitys ja lääkkeet,2023,75524.06,headcount_nearby_year
+SE,Vinnova,559282-6076,PERIsign AB,micro_or_small,Lääkinnälliset laitteet,2023,36066.49,Vinnova_7_award_year
+SE,Vinnova,559355-9981,Prolevi Bio AB,micro_or_small,Lääkekehitys ja lääkkeet,2023,4094.5,Vinnova_7_award_year
+SE,Vinnova,556810-9465,QureTech Bio AB,micro,Lääkekehitys ja lääkkeet,2023,134726.97,headcount_award_year
+SE,Vinnova,559319-9960,Rarity Bioscience AB,micro,Diagnostiikka ja bioanalytiikka,2023,28375.12,headcount_award_year
+SE,Vinnova,559239-2814,RegenCura AB,micro_or_small,Biomateriaalit,2023,57242.73,Vinnova_7_award_year
+SE,Vinnova,559233-3438,Resitu Medical AB,micro,Lääkinnälliset laitteet,2023,106599.16,headcount_nearby_year
+SE,Vinnova,559398-6127,SEQURNA AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2023,23521.62,Vinnova_7_award_year
+SE,Vinnova,559436-6998,Samplimy Medical AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2023,23521.62,Vinnova_7_award_year
+SE,Vinnova,559274-2406,Sorbus Biomedical AB,micro_or_small,Lääkinnälliset laitteet,2023,2613.51,Vinnova_7_award_year
+SE,Vinnova,559346-0586,Stealth Labels Biotech AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2023,46172.07,Vinnova_7_award_year
+SE,Vinnova,559335-7972,UTIlizer AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2023,4068.37,Vinnova_7_award_year
+SE,Vinnova,559120-3830,VOC Diagnostics AB,micro,Diagnostiikka ja bioanalytiikka,2023,34284.58,headcount_nearby_year
+SE,Vinnova,559326-4244,eContinence AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2023,25263.96,Vinnova_7_award_year
+SE,Vinnova,559387-9066,AirZyme Sweden AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2024,94467.53,Vinnova_7_award_year
+SE,Vinnova,559338-7458,Akiram Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2024,23616.88,headcount_award_year
+SE,Vinnova,559355-2762,Alder Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2024,75770.83,headcount_award_year
+SE,Vinnova,559216-2332,AmyloiDia Sweden AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2024,7872.29,Vinnova_7_award_year
+SE,Vinnova,559248-2870,Aplex Bio AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2024,2624.1,Vinnova_7_award_year
+SE,Vinnova,559324-6472,AquaFood AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2024,78722.94,Vinnova_7_award_year
+SE,Vinnova,559184-0136,Asgard Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2024,33912.83,headcount_award_year
+SE,Vinnova,559327-3211,Basic Genomics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2024,78774.46,Vinnova_7_award_year
+SE,Vinnova,559291-0797,Beat Vascular Health AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2024,93796.37,Vinnova_7_award_year
+SE,Vinnova,559026-9360,BioReperia AB,micro,Lääkekehitys ja lääkkeet,2024,32976.16,headcount_nearby_year
+SE,Vinnova,556754-5735,Biomedical Bonding AB,micro,Biomateriaalit,2024,25366.28,headcount_award_year
+SE,Vinnova,559430-2068,Blood Simpling AB,micro_or_small,Lääkinnälliset laitteet,2024,2624.1,Vinnova_7_award_year
+SE,Vinnova,559523-4435,Bonsai Biotherapeutics AB,micro,Lääkekehitys ja lääkkeet,2024,97294.88,headcount_nearby_year
+SE,Vinnova,559392-7485,CUBO Biotechnologies AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2024,78722.94,Vinnova_7_award_year
+SE,Vinnova,556964-8438,Cellevate AB,small,Teollinen ja ympäristöbioteknologia,2024,82409.19,headcount_nearby_year
+SE,Vinnova,559401-2345,Curve Biotech AB,micro,Teollinen ja ympäristöbioteknologia,2024,151674.26,headcount_award_year + Vinnova_7
+SE,Vinnova,559248-6889,Cyclezyme AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2024,7872.29,Vinnova_7_award_year
+SE,Vinnova,559159-3867,DermaCut AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2024,22815.94,Vinnova_7_award_year
+SE,Vinnova,556966-4955,Elicera Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2024,3970.39,headcount_award_year
+SE,Vinnova,559273-0781,Epigenica AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2024,119262.67,Vinnova_7_award_year
+SE,Vinnova,556889-3282,Fluicell AB,small,Teollinen ja ympäristöbioteknologia,2024,209927.84,headcount_award_year
+SE,Vinnova,559000-7026,Gedea Biotech AB,micro,Lääkekehitys ja lääkkeet,2024,22364.99,headcount_nearby_year
+SE,Vinnova,559025-3828,Geras Solutions AB,micro,Digitaalinen terveys ja terveystekoäly,2024,29502.24,headcount_award_year
+SE,Vinnova,556860-8284,Icellate Medical AB,small,Diagnostiikka ja bioanalytiikka,2024,17493.99,headcount_nearby_year
+SE,Vinnova,559202-6297,Implexion Pharma AB,micro_or_small,Lääkekehitys ja lääkkeet,2024,2624.1,Vinnova_7_award_year
+SE,Vinnova,559239-8746,Key2Brain AB,micro_or_small,Lääkekehitys ja lääkkeet,2024,95342.22,Vinnova_7_award_year
+SE,Vinnova,559401-7971,Lead Biologics International AB,micro_or_small,Lääkekehitys ja lääkkeet,2024,60371.75,Vinnova_7_award_year
+SE,Vinnova,559303-1221,Mantis Photonics AB,micro_or_small,Lääkinnälliset laitteet,2024,2370.42,Vinnova_7_award_year
+SE,Vinnova,559296-0644,Meela AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2024,7872.29,Vinnova_7_award_year
+SE,Vinnova,559163-6393,MetaCurUm Biotech AB,micro,Lääkekehitys ja lääkkeet,2024,78722.94,headcount_nearby_year
+SE,Vinnova,559195-5918,Moligo Technologies AB,micro,Diagnostiikka ja bioanalytiikka,2024,165373.02,headcount_award_year
+SE,Vinnova,559336-4465,MycoMine AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2024,24928.93,Vinnova_7_award_year
+SE,Vinnova,559053-3658,NEOGAP Therapeutics AB,small,Lääkekehitys ja lääkkeet,2024,218674.83,headcount_award_year
+SE,Vinnova,559320-6773,Navari Surgical AB,micro_or_small,Lääkinnälliset laitteet,2024,80953.42,Vinnova_7_award_year
+SE,Vinnova,556965-8361,NextCell Pharma AB,small,Lääkekehitys ja lääkkeet,2024,6691.83,headcount_nearby_year
+SE,Vinnova,556923-0955,Pharem Biotech AB,micro,Teollinen ja ympäristöbioteknologia,2024,47124.07,headcount_award_year
+SE,Vinnova,559319-9960,Rarity Bioscience AB,small,Diagnostiikka ja bioanalytiikka,2024,33033.64,headcount_award_year
+SE,Vinnova,559239-2814,RegenCura AB,micro_or_small,Biomateriaalit,2024,42310.43,Vinnova_7_award_year
+SE,Vinnova,559233-3438,Resitu Medical AB,micro,Lääkinnälliset laitteet,2024,132161.84,headcount_award_year
+SE,Vinnova,559398-6127,SEQURNA AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2024,2624.1,Vinnova_7_award_year
+SE,Vinnova,559436-6998,Samplimy Medical AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2024,2624.1,Vinnova_7_award_year
+SE,Vinnova,559285-5968,SolEdits AB,micro_or_small,Maatalousbioteknologia,2024,61228.95,Vinnova_7_award_year
+SE,Vinnova,559120-3830,VOC Diagnostics AB,micro,Diagnostiikka ja bioanalytiikka,2024,117926.86,headcount_award_year
+SE,Vinnova,559326-4244,eContinence AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2024,2624.1,Vinnova_7_award_year
+SE,Vinnova,559387-9066,AirZyme Sweden AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2025,166794.68,Vinnova_7_award_year
+SE,Vinnova,559338-7458,Akiram Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2025,161685.38,headcount_award_year
+SE,Vinnova,559355-2762,Alder Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2025,1355.47,headcount_nearby_year
+SE,Vinnova,559324-6472,AquaFood AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2025,90364.44,Vinnova_7_award_year
+SE,Vinnova,559327-3211,Basic Genomics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2025,150941.24,Vinnova_7_award_year
+SE,Vinnova,559291-0797,Beat Vascular Health AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2025,9036.44,Vinnova_7_award_year
+SE,Vinnova,559026-9360,BioReperia AB,micro,Lääkekehitys ja lääkkeet,2025,40664.0,headcount_award_year + Vinnova_7
+SE,Vinnova,556754-5735,Biomedical Bonding AB,micro,Biomateriaalit,2025,23441.6,headcount_nearby_year
+SE,Vinnova,559523-4435,Bonsai Biotherapeutics AB,micro,Lääkekehitys ja lääkkeet,2025,30374.88,headcount_award_year
+SE,Vinnova,559477-8770,COMAS Medical Technologies AB,micro_or_small,Lääkinnälliset laitteet,2025,40664.0,Vinnova_7_award_year
+SE,Vinnova,559223-5427,CSW Therapeutics AB,micro_or_small,Lääkinnälliset laitteet,2025,129249.81,Vinnova_7_award_year
+SE,Vinnova,559392-7485,CUBO Biotechnologies AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2025,96238.13,Vinnova_7_award_year
+SE,Vinnova,556964-8438,Cellevate AB,small,Teollinen ja ympäristöbioteknologia,2025,198063.84,headcount_award_year
+SE,Vinnova,559396-9073,Cellufy AB,micro_or_small,Biomateriaalit,2025,216856.02,Vinnova_7_award_year
+SE,Vinnova,559267-5580,Cognes Medical Solutions AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2025,46022.61,Vinnova_7_award_year
+SE,Vinnova,559291-9681,Countagen AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2025,181632.53,Vinnova_7_award_year
+SE,Vinnova,559401-2345,Curve Biotech AB,micro,Teollinen ja ympäristöbioteknologia,2025,159042.32,headcount_award_year + Vinnova_7
+SE,Vinnova,559159-3867,DermaCut AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2025,13128.06,Vinnova_7_award_year
+SE,Vinnova,556966-4955,Elicera Therapeutics AB,micro,Lääkekehitys ja lääkkeet,2025,27109.33,headcount_award_year
+SE,Vinnova,559273-0781,Epigenica AB,micro,Diagnostiikka ja bioanalytiikka,2025,273684.48,headcount_award_year + Vinnova_7
+SE,Vinnova,559474-2198,Extem Pharma AB,micro_or_small,Lääkekehitys ja lääkkeet,2025,40664.0,Vinnova_7_award_year
+SE,Vinnova,556889-3282,Fluicell AB,small,Teollinen ja ympäristöbioteknologia,2025,216874.66,headcount_award_year
+SE,Vinnova,559025-3828,Geras Solutions AB,micro,Digitaalinen terveys ja terveystekoäly,2025,18319.49,headcount_nearby_year
+SE,Vinnova,559239-8746,Key2Brain AB,micro_or_small,Lääkekehitys ja lääkkeet,2025,90364.44,Vinnova_7_award_year
+SE,Vinnova,559401-7971,Lead Biologics International AB,micro_or_small,Lääkekehitys ja lääkkeet,2025,107977.64,Vinnova_7_award_year
+SE,Vinnova,559384-5778,Leyr Health AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2025,40664.0,Vinnova_7_award_year
+SE,Vinnova,559303-1221,Mantis Photonics AB,micro_or_small,Lääkinnälliset laitteet,2025,7346.58,Vinnova_7_award_year
+SE,Vinnova,559163-6393,MetaCurUm Biotech AB,micro,Lääkekehitys ja lääkkeet,2025,97579.15,headcount_award_year
+SE,Vinnova,559195-5918,Moligo Technologies AB,micro,Diagnostiikka ja bioanalytiikka,2025,34491.84,headcount_award_year
+SE,Vinnova,559336-4465,MycoMine AB,micro_or_small,Teollinen ja ympäristöbioteknologia,2025,162204.17,Vinnova_7_award_year
+SE,Vinnova,559053-3658,NEOGAP Therapeutics AB,small,Lääkekehitys ja lääkkeet,2025,270192.75,headcount_award_year
+SE,Vinnova,559458-6074,NEXUS Epigenomics AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2025,40664.0,Vinnova_7_award_year
+SE,Vinnova,559335-4706,Nano Dentica AB,micro_or_small,Biomateriaalit,2025,58691.71,Vinnova_7_award_year
+SE,Vinnova,559320-6773,Navari Surgical AB,micro_or_small,Lääkinnälliset laitteet,2025,103916.85,Vinnova_7_award_year
+SE,Vinnova,556965-8361,NextCell Pharma AB,small,Lääkekehitys ja lääkkeet,2025,-194.85,headcount_award_year
+SE,Vinnova,556923-0955,Pharem Biotech AB,micro,Teollinen ja ympäristöbioteknologia,2025,5463.99,headcount_award_year
+SE,Vinnova,559485-2575,Precisiumai AB,micro_or_small,Digitaalinen terveys ja terveystekoäly,2025,65062.4,Vinnova_7_award_year
+SE,Vinnova,556810-9465,QureTech Bio AB,micro,Lääkekehitys ja lääkkeet,2025,2080.01,headcount_award_year
+SE,Vinnova,559233-3438,Resitu Medical AB,micro,Lääkinnälliset laitteet,2025,5431.2,headcount_nearby_year
+SE,Vinnova,559419-5298,SampleFacts AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2025,81327.91,Vinnova_7_award_year
+SE,Vinnova,559436-6998,Samplimy Medical AB,micro_or_small,Diagnostiikka ja bioanalytiikka,2025,40664.0,Vinnova_7_award_year
+SE,Vinnova,559511-6731,Serendo therapeutics AB,micro_or_small,Lääkekehitys ja lääkkeet,2025,40627.85,Vinnova_7_award_year
+SE,Vinnova,559285-5968,SolEdits AB,micro_or_small,Maatalousbioteknologia,2025,108437.33,Vinnova_7_award_year
+SE,Vinnova,559120-3830,VOC Diagnostics AB,micro,Diagnostiikka ja bioanalytiikka,2025,66499.24,headcount_award_year
