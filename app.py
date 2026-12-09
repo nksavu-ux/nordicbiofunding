@@ -72,6 +72,194 @@ def sector_labels():
         return json.load(file)
 
 
+MAP_HOVER_CSS = """
+body { margin: 0; }
+
+.country-card {
+    position: fixed;
+    z-index: 1;
+    pointer-events: none;
+    box-sizing: border-box;
+    width: min(292px, calc(100vw - 12px));
+    padding: 12px 14px;
+    background: white;
+    color: #263f32;
+    border: 1px solid #d6e6da;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #263f3220;
+    font: 13px/1.35 system-ui, sans-serif;
+}
+
+.country-card > strong {
+    display: block;
+    font-size: 15px;
+}
+
+.country-summary {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2px 10px;
+    margin-top: 2px;
+}
+
+.country-summary strong { font-size: 14px; }
+.country-summary span { color: #52665a; }
+
+.country-sectors {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 9px;
+    padding-top: 9px;
+    border-top: 1px solid #e6eee8;
+}
+
+.funding-ring {
+    position: relative;
+    flex: 0 0 46px;
+    height: 46px;
+    border-radius: 50%;
+}
+
+.funding-ring::after {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border-radius: 50%;
+    background: white;
+}
+
+.country-sectors ul {
+    flex: 1;
+    min-width: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.country-sectors li {
+    display: grid;
+    grid-template-columns: 7px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+}
+
+.country-sectors li + li { margin-top: 4px; }
+
+.country-sectors li::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--swatch, transparent);
+}
+
+.sector-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sector-value { font-variant-numeric: tabular-nums; }
+"""
+
+MAP_HOVER_JS = """
+const map = document.getElementById('{plot_id}');
+const card = document.createElement('div');
+card.className = 'country-card';
+card.hidden = true;
+document.body.appendChild(card);
+
+const detailLine = (text, tag = 'span') => {
+    const line = document.createElement(tag);
+    line.textContent = text;
+    return line;
+};
+
+const colors = ['#286449', '#69a37a', '#396d7a', '#a8c788', '#c4d2cb'];
+const euro = new Intl.NumberFormat('en-IE', {
+    style: 'currency', currency: 'EUR', maximumFractionDigits: 0,
+});
+const percent = new Intl.NumberFormat('en', {
+    style: 'percent', maximumFractionDigits: 1,
+});
+
+const shortSectors = new Map([
+    ['Biotechnology, bio-based materials and development of supplements and herbal products', 'Biotech and bio-based products'],
+    ['Glucose monitoring; wearable and needle-free health technology', 'Glucose monitoring'],
+    ['Precision fermentation; synthetic biology; food proteins', 'Precision fermentation'],
+]);
+
+function addSectorBreakdown(sectors, pieAvailable) {
+    const section = document.createElement('div');
+    section.className = 'country-sectors';
+    section.setAttribute('aria-label', 'Funding by sector');
+    const total = sectors.reduce((sum, [, value]) => sum + value, 0);
+    if (pieAvailable) {
+        let start = 0;
+        const stops = sectors.map(([, value], index) => {
+            const end = start + (value / total) * 100;
+            const stop = colors[index] + ' ' + start + '% ' + end + '%';
+            start = end;
+            return stop;
+        });
+        const ring = detailLine('');
+        ring.className = 'funding-ring';
+        ring.style.background = 'conic-gradient(' + stops.join(', ') + ')';
+        ring.setAttribute('aria-hidden', 'true');
+        section.append(ring);
+    }
+    const legend = document.createElement('ul');
+    sectors.forEach(([name, value], index) => {
+        const label = detailLine(shortSectors.get(name) ?? name.split(';')[0]);
+        label.className = 'sector-name';
+        label.title = name;
+        const amount = detailLine(pieAvailable ? percent.format(value / total) : euro.format(value));
+        amount.className = 'sector-value';
+        const item = document.createElement('li');
+        if (pieAvailable) item.style.setProperty('--swatch', colors[index]);
+        item.append(label, amount);
+        legend.append(item);
+    });
+    section.append(legend);
+    card.append(section);
+}
+
+function showCountry(event) {
+    const point = event.points[0];
+    const country = detailLine(point.location, 'strong');
+    card.replaceChildren(country);
+    if (!point.customdata) {
+        card.append(detailLine('No records for this year'));
+    } else {
+        const [count, sectors, pieAvailable] = point.customdata;
+        const summary = document.createElement('div');
+        summary.className = 'country-summary';
+        const amount = detailLine(euro.format(point.z), 'strong');
+        const companyCount = detailLine(count + (count === 1 ? ' company' : ' companies'));
+        summary.append(amount, companyCount);
+        card.append(summary);
+        addSectorBreakdown(sectors, pieAvailable);
+    }
+    card.hidden = false;
+    const pointer = event.event;
+    const x = pointer?.clientX ?? 12;
+    const y = pointer?.clientY ?? 12;
+    const left = x + 14 + card.offsetWidth <= innerWidth ? x + 14 : x - 14 - card.offsetWidth;
+    card.style.left = Math.max(4, Math.min(left, innerWidth - card.offsetWidth - 4)) + 'px';
+    card.style.top = Math.max(0, Math.min(y + 12, innerHeight - card.offsetHeight - 4)) + 'px';
+}
+
+map.on('plotly_hover', showCountry);
+map.on('plotly_click', showCountry);
+map.on('plotly_unhover', () => { card.hidden = true; });
+map.addEventListener('pointerleave', () => { card.hidden = true; });
+"""
+
+
 def sector_breakdown(data):
     sectors = data["bio_category"].replace(sector_labels()).fillna("Unspecified")
     totals = data.groupby(["country_code", sectors])["awarded_eur"].sum()
@@ -80,7 +268,7 @@ def sector_breakdown(data):
         amounts = amounts.droplevel(0).sort_values(ascending=False)
         slices = [[name, float(value)] for name, value in amounts.head(4).items()]
         if len(amounts) > 4:
-            slices.append(["Remaining sectors", float(amounts.iloc[4:].sum())])
+            slices.append(["Other", float(amounts.iloc[4:].sum())])
         pie_available = amounts.ge(0).all() and amounts.sum() > 0
         breakdown[code] = [slices, bool(pie_available)]
     return breakdown
@@ -205,11 +393,10 @@ def overview():
             fig = funding_map(annual, color_range)
             map_html = fig.to_html(
                 full_html=False, include_plotlyjs="cdn", div_id="funding-map",
-                post_script=(ROOT / "assets/map_hover.js").read_text(encoding="utf-8"),
+                post_script=MAP_HOVER_JS,
                 config={"scrollZoom": False, "displayModeBar": False, "doubleClick": False, "responsive": True},
             )
-            css = (ROOT / "assets/map.css").read_text(encoding="utf-8")
-            html(f"<style>{css}</style>{map_html}", height=850)
+            html(f"<style>{MAP_HOVER_CSS}</style>{map_html}", height=850)
             st.caption("Hover or tap a country to see how its recorded funding is split by sector.")
         except OSError:
             st.error("The country boundaries file could not be opened.")
